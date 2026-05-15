@@ -1,0 +1,12 @@
+{%  extends 'videostream/base.html' %}
+{% load static %}
+{% block head %}
+<link rel="stylesheet" type="text/css" href="{% static 'css/video.css' %}">
+{% endblock %}
+{% block video %}
+<div class="card">
+    <img src="{% url 'video_render' %}" alt="">
+</div>
+{% endblock %}
+
+
